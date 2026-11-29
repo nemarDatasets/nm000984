@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Charles Mcclary": {},
+    "Mohammad Y. M. Naser": {},
+    "Sumayyah Repole": {},
+    "Ben McKinney": {},
+    "Sylvia Bhattacharya": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.21227/ny7b-tf07",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000984",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000984",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "11.56 MB (17 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains fNIRS recordings from 16 college students who watched a relaxing baseline video followed by an emotion-eliciting video targeting one quadrant of the valence-arousal plane, then reported the emotion they felt. It is a BIDS-NIRS conversion of the fNIRS portion of a multi-modal release that also included EEG, ECG and EMG recorded with other devices. Recordings were made with a forehead-mounted 8-emitter, 8-detector headset at 660 and 850 nm.",
+  "methods_description": "Participants at the Neuro-Interaction Innovation Lab, Kennesaw State University, watched a ~30 s relaxing baseline video and then one emotion-eliciting video. fNIRS was recorded with a Biopac MEDELOPT-M EEG/fNIRS headset (8 emitters, 8 detectors over the forehead, 660 and 850 nm wavelengths, 48 raw-intensity streams at 16 Hz). Data were stored as SNIRF files and converted to BIDS-NIRS with signal values unchanged.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "ECG"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "Emotion-Focused Therapy",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000071441"
+    },
+    {
+      "term": "valence-arousal"
+    },
+    {
+      "term": "multimodal physiological signals"
+    }
+  ],
+  "source_hash": "ddefd827f723674b744d0e85dc66ef29aeef1855b1d398a83c3c27b0fd4d104e"
+}
