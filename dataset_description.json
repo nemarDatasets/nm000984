@@ -1,0 +1,32 @@
+{
+  "Name": "Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Charles Mcclary",
+    "Mohammad Y. M. Naser",
+    "Sumayyah Repole",
+    "Ben McKinney",
+    "Sylvia Bhattacharya"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.21227/ny7b-tf07",
+      "DOI": "doi:10.21227/ny7b-tf07"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://ieee-dataport.org/documents/dataset-multi-modal-physiological-signals-fnirs-eeg-ecg-emg-recorded-across-different"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework fNIRS intake (claude-fnirs-intake)",
+      "Description": "Format conversion to BIDS-NIRS; signal values unchanged; identifying metadata removed (see README)."
+    }
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the Institutional Review Board (IRB) under protocol number FY24-391, and informed consent was obtained from all participants."
+  ]
+}

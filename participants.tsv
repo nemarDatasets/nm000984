@@ -1,0 +1,17 @@
+participant_id	age	self_reported_emotion	sex	valence_arousal_quadrant
+sub-000	29	Gloomy	M	3
+sub-001	23	Calm	M	4
+sub-002	24	Satisfied	F	4
+sub-003	42	Satisfied	F	4
+sub-004	32	Amused	M	1
+sub-005	25	Calm	M	4
+sub-006	28	Amused	M	1
+sub-007	23	Frustrated	M	2
+sub-008	23	Gloomy	M	3
+sub-009	28	Calm	M	4
+sub-010	21	Calm	M	4
+sub-011	33	Amused	F	1
+sub-012	28	Frustrated	M	2
+sub-013	28	Calm	M	4
+sub-014	27	Calm	F	4
+sub-015	25	Calm	M	4

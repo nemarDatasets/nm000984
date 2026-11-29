@@ -1,0 +1,19 @@
+{
+    "TaskName": "emotion",
+    "Manufacturer": "Biopac",
+    "PowerLineFrequency": "n/a",
+    "SamplingFrequency": 16.0,
+    "SoftwareFilters": "n/a",
+    "RecordingDuration": 99.375,
+    "RecordingType": "continuous",
+    "EEGChannelCount": 0,
+    "EOGChannelCount": 0,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 0,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 0,
+    "NIRSChannelCount": 48,
+    "NIRSSourceOptodeCount": 8,
+    "NIRSDetectorOptodeCount": 8,
+    "ManufacturersModelName": "MEDELOPT-M"
+}

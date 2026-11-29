@@ -1,0 +1,14 @@
+{
+  "age": {
+    "Description": "Age in years, from the participant table in the upstream Documentation.pdf"
+  },
+  "self_reported_emotion": {
+    "Description": "Emotion the participant reported after the video (one of eight on 'The Emotional Scale'), from the upstream participant table"
+  },
+  "sex": {
+    "Description": "Self-reported sex (M/F), from the participant table in the upstream Documentation.pdf"
+  },
+  "valence_arousal_quadrant": {
+    "Description": "Quadrant (1-4) of the valence-arousal plane of the video the participant watched, from the upstream participant table"
+  }
+}

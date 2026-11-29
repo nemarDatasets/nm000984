@@ -1,0 +1,4 @@
+1.0.0 2026-11-29
+  - Initial BIDS-NIRS conversion of the 16 released SNIRF files (format conversion only; see README).
+  - sub-003 rebuilt from 003/003_NIRS.csv because the released 003/003.snirf is a byte copy of 007/007.snirf (column order verified exactly on 14 participants).
+  - Upstream EEG/ECG/EMG CSV files and Documentation.pdf not included.

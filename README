@@ -1,0 +1,36 @@
+# Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States
+
+Source: doi:10.21227/ny7b-tf07 (CC-BY-4.0). Authors as listed by the source (DataCite record 10.21227/ny7b-tf07): Charles Mcclary, Mohammad Y. M. Naser, Sumayyah Repole, Ben McKinney, Sylvia Bhattacharya.
+Related publication: https://ieee-dataport.org/documents/dataset-multi-modal-physiological-signals-fnirs-eeg-ecg-emg-recorded-across-different
+
+This is a BIDS-NIRS conversion of 16 recording file(s) from 16 participant label(s).
+Subject, task and run labels are derived from the upstream file names; see participants.json for what each column means and how much the source documents it.
+
+## What was changed
+- Signal arrays, time vectors, wavelengths and optode positions are copied unchanged from the source files.
+- SNIRF metaDataTags were reduced to subject ID, units, measurement date/time and device tags; measurement date and time are removed (written as 'unknown'; scans.tsv acq_time n/a). Removed tags: none.
+- Upstream file names, which in some releases contain personal names, are replaced by BIDS names.
+
+
+## Optode positions
+Positions are kept inside each SNIRF file (probe group, units per LengthUnit) exactly as the source gives them. No optodes.tsv/coordsystem.json is written because the source does not state the coordinate system.
+
+## Not stated by the source
+- The coordinate system of the optode positions: the SNIRF probe gives flat (z = 0) layout coordinates in mm, kept only inside the SNIRF files; source 7/detector 7 and source 8/detector 8 share a position.
+- What the device trigger values mean.
+
+## About this recording
+- Source documentation (Documentation.pdf on the record): 16 college students, Neuro-Interaction Innovation Lab, Kennesaw State University, August-November 2024. Each participant watched a relaxing baseline video (about 30 s) and then one emotion-eliciting video for one quadrant of the valence-arousal plane, then reported the emotion felt.
+- fNIRS device per the documentation: Biopac MEDELOPT-M EEG/fNIRS headset, 8 emitters and 8 detectors over the forehead, wavelengths 660 and 850 nm, 48 raw-intensity streams (arbitrary units) at 16 Hz. The SNIRF files' ManufacturerName tag reads 'SeenelImaging'.
+- sub-003: the released 003/003.snirf is byte-identical to 007/007.snirf and matches 007_fNIRS.csv, so it is not used. sub-003 is rebuilt from the released 003/003_NIRS.csv: for 14 of the other 15 participants the SNIRF data equal their CSV columns exactly in one fixed column order, with one extra trailing CSV row (sub-015, whose SNIRF is at 4 Hz, does not match its CSV); the same order is applied to 003_NIRS.csv, the trailing row dropped, time = sample index / 16 Hz, and probe/wavelengths taken from the other files. sub-003 has no device trigger events.
+- Only the fNIRS SNIRF files are converted. The release also has per-participant EEG (8 channels, 512 Hz), ECG and EMG (250 Hz) CSV files recorded with other devices; they are not included here.
+- events.tsv: the stimulus groups stored in each SNIRF file (names '1'..'5', 10-s durations as written by the device). The documentation does not say what the trigger values mean.
+- scans.tsv: marker_fnirs_sample_* are the fNIRS sample indices from the upstream <id>_MARKERS.csv for the beginning of the baseline video (t0), the start of the emotional video (t1) and its end (t2), copied as given. They do not always agree with the SNIRF triggers.
+- sub-015: its SNIRF file is sampled at 4 Hz (396 samples, 98.75 s), not the 16 Hz stated in the documentation, and its MARKERS indices (0, 123, 488) do not fit that file at either rate. Kept as released.
+- Several recordings contain samples at the 16-bit ceiling (65535), i.e. detector saturation, as released.
+
+
+## Ethics
+Ethics statement, verbatim from the dataset's own Documentation.pdf on IEEE DataPort (doi:10.21227/ny7b-tf07), Section 1 Experimental Setup; the study ran at Kennesaw State University:
+
+> The study was approved by the Institutional Review Board (IRB) under protocol number FY24-391, and informed consent was obtained from all participants.
