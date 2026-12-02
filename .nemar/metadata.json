@@ -25,7 +25,7 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States",
+  "title": "Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States (fNIRS-only subset)",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",
@@ -41,32 +41,20 @@
     ".snirf",
     ".tsv"
   ],
-  "description": "This dataset contains fNIRS recordings from 16 college students who watched a relaxing baseline video followed by an emotion-eliciting video targeting one quadrant of the valence-arousal plane, then reported the emotion they felt. It is a BIDS-NIRS conversion of the fNIRS portion of a multi-modal release that also included EEG, ECG and EMG recorded with other devices. Recordings were made with a forehead-mounted 8-emitter, 8-detector headset at 660 and 850 nm.",
-  "methods_description": "Participants at the Neuro-Interaction Innovation Lab, Kennesaw State University, watched a ~30 s relaxing baseline video and then one emotion-eliciting video. fNIRS was recorded with a Biopac MEDELOPT-M EEG/fNIRS headset (8 emitters, 8 detectors over the forehead, 660 and 850 nm wavelengths, 48 raw-intensity streams at 16 Hz). Data were stored as SNIRF files and converted to BIDS-NIRS with signal values unchanged.",
+  "description": "This dataset is the fNIRS-only subset of IEEE DataPort record DOI 10.21227/ny7b-tf07, containing fNIRS recordings from 16 college students who watched a relaxing baseline video followed by an emotion-eliciting video targeting one quadrant of the valence-arousal plane, then reported the emotion they felt. It is a BIDS-NIRS conversion of only the fNIRS portion of the multi-modal release; the upstream EEG, ECG, and EMG files are excluded. Recordings were made with a forehead-mounted 8-emitter, 8-detector headset at 660 and 850 nm.",
+  "methods_description": "Participants at the Neuro-Interaction Innovation Lab, Kennesaw State University, watched a ~30 s relaxing baseline video and then one emotion-eliciting video. fNIRS was recorded with a Biopac MEDELOPT-M EEG/fNIRS headset (8 emitters, 8 detectors over the forehead, 660 and 850 nm wavelengths, 48 raw-intensity streams at 16 Hz). Fifteen of the 16 SNIRF files were converted to BIDS-NIRS with signal values unchanged; sub-003 was rebuilt from 003/003_NIRS.csv (one trailing CSV row dropped, 16 Hz time axis reconstructed, and probe geometry and wavelengths borrowed from the other files) because the released 003/003.snirf was byte-identical to 007/007.snirf.",
   "keywords": [
     {
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
-    },
-    {
-      "term": "ECG"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "Emotion-Focused Therapy",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000071441"
+      "term": "fNIRS-only subset"
     },
     {
       "term": "valence-arousal"
     },
     {
-      "term": "multimodal physiological signals"
+      "term": "emotion"
     }
   ],
   "source_hash": "ddefd827f723674b744d0e85dc66ef29aeef1855b1d398a83c3c27b0fd4d104e"

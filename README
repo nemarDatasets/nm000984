@@ -1,19 +1,19 @@
-# Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States
+# Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States (fNIRS-only subset)
 
-Source: doi:10.21227/ny7b-tf07 (CC-BY-4.0). Authors as listed by the source (DataCite record 10.21227/ny7b-tf07): Charles Mcclary, Mohammad Y. M. Naser, Sumayyah Repole, Ben McKinney, Sylvia Bhattacharya.
-Related publication: https://ieee-dataport.org/documents/dataset-multi-modal-physiological-signals-fnirs-eeg-ecg-emg-recorded-across-different
+Source: IEEE DataPort DOI `10.21227/ny7b-tf07` (https://doi.org/10.21227/ny7b-tf07; CC-BY-4.0), distinguishing this record from the other same-title IEEE DataPort release. Authors as listed by the source (DataCite record 10.21227/ny7b-tf07): Charles Mcclary, Mohammad Y. M. Naser, Sumayyah Repole, Ben McKinney, Sylvia Bhattacharya.
+Related record page: https://ieee-dataport.org/documents/dataset-multi-modal-physiological-signals-fnirs-eeg-ecg-emg-recorded-across-different
 
-This is a BIDS-NIRS conversion of 16 recording file(s) from 16 participant label(s).
+This deposit is the **fNIRS-only subset** of source record `10.21227/ny7b-tf07`, converted to BIDS-NIRS across 16 recording file(s) from 16 participant label(s). Upstream EEG, ECG, and EMG CSV files and `Documentation.pdf` are excluded.
 Subject, task and run labels are derived from the upstream file names; see participants.json for what each column means and how much the source documents it.
 
-## What was changed
-- Signal arrays, time vectors, wavelengths and optode positions are copied unchanged from the source files.
+## Conversion
+- For 15 of the 16 participants (all except `sub-003`), signal arrays, time vectors, wavelengths and optode positions are copied unchanged from the source SNIRF files.
+- For `sub-003`, the released `003/003.snirf` is byte-identical to `007/007.snirf`, so `sub-003` was rebuilt from the source CSV (`003/003_NIRS.csv`) with one trailing CSV row dropped, a reconstructed 16 Hz time axis (`sample index / 16 Hz`), and probe geometry and wavelengths borrowed from the other 15 SNIRF files (no device trigger events).
 - SNIRF metaDataTags were reduced to subject ID, units, measurement date/time and device tags; measurement date and time are removed (written as 'unknown'; scans.tsv acq_time n/a). Removed tags: none.
 - Upstream file names, which in some releases contain personal names, are replaced by BIDS names.
 
-
 ## Optode positions
-Positions are kept inside each SNIRF file (probe group, units per LengthUnit) exactly as the source gives them. No optodes.tsv/coordsystem.json is written because the source does not state the coordinate system.
+Positions are kept inside each SNIRF file (probe group, units per LengthUnit) exactly as the source gives them (for `sub-003`, borrowed from the other 15 SNIRF files as noted above). No optodes.tsv/coordsystem.json is written because the source does not state the coordinate system.
 
 ## Not stated by the source
 - The coordinate system of the optode positions: the SNIRF probe gives flat (z = 0) layout coordinates in mm, kept only inside the SNIRF files; source 7/detector 7 and source 8/detector 8 share a position.
@@ -29,7 +29,6 @@ Positions are kept inside each SNIRF file (probe group, units per LengthUnit) ex
 - sub-015: its SNIRF file is sampled at 4 Hz (396 samples, 98.75 s), not the 16 Hz stated in the documentation, and its MARKERS indices (0, 123, 488) do not fit that file at either rate. Kept as released.
 - Several recordings contain samples at the 16-bit ceiling (65535), i.e. detector saturation, as released.
 
-
 ## Ethics
 Ethics statement, verbatim from the dataset's own Documentation.pdf on IEEE DataPort (doi:10.21227/ny7b-tf07), Section 1 Experimental Setup; the study ran at Kennesaw State University:
 
@@ -37,13 +36,13 @@ Ethics statement, verbatim from the dataset's own Documentation.pdf on IEEE Data
 
 ## Citation and contact
 
-Charles Mcclary, Mohammad Y. M. Naser, Sumayyah Repole, Ben McKinney, Sylvia Bhattacharya. "Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States". https://doi.org/10.21227/ny7b-tf07. This deposit is a signal-identical BIDS conversion of that release.
+Charles Mcclary, Mohammad Y. M. Naser, Sumayyah Repole, Ben McKinney, Sylvia Bhattacharya. "Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States" (source DOI 10.21227/ny7b-tf07, https://doi.org/10.21227/ny7b-tf07). This deposit is a BIDS-NIRS conversion of the fNIRS-only subset of that release (15 of 16 SNIRF recordings copied unchanged; sub-003 rebuilt from CSV as documented in Conversion and About this recording).
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: The study was approved by the Institutional Review Board (IRB) under protocol number FY24-391, and informed consent was obtained from all participants..
+- Licence recorded for this deposit: CC-BY-4.0 (matching the upstream IEEE DataPort record doi:10.21227/ny7b-tf07, Creative Commons Attribution 4.0 International).
+- Ethics approvals recorded in dataset_description.json: The study was approved by the Institutional Review Board (IRB) under protocol number FY24-391, and informed consent was obtained from all participants.
 
 ## At a glance
 
-- 16 participant(s); 16 SNIRF recording(s); task(s): emotion; device (sidecar): Biopac MEDELOPT-M; sampling 16.0 Hz (conversion is signal-identical; details in Conversion below).
+- 16 participant(s); 16 SNIRF recording(s) (fNIRS-only subset of source DOI 10.21227/ny7b-tf07; EEG, ECG, and EMG excluded); task(s): emotion; device (sidecar): Biopac MEDELOPT-M; sampling 16.0 Hz (15 of 16 recordings copied unchanged; sub-003 rebuilt from CSV; see Conversion above).

@@ -1,3 +1,9 @@
+1.0.2 2026-12-02
+  - Publication review fixes: clarify in catalog metadata (dataset_description.json and .nemar/metadata.json), README, and CHANGES that this deposit is the fNIRS-only subset of IEEE DataPort source DOI 10.21227/ny7b-tf07 (distinguishing it from the other same-title IEEE DataPort record; EEG, ECG, and EMG remain excluded).
+  - Qualify README, CHANGES, dataset_description.json, and .nemar/metadata.json statements about unchanged conversion: 15 of 16 SNIRF recordings were copied unchanged, while sub-003 was rebuilt from 003/003_NIRS.csv with a dropped trailing row, a reconstructed 16 Hz time axis, and probe geometry/wavelengths borrowed from the other files.
+  - Remove false no-licence boilerplate in README (source record 10.21227/ny7b-tf07 is CC-BY-4.0) and rename conversion section to Conversion.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: HowToAcknowledge citation.
@@ -7,6 +13,6 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-11-29
-  - Initial BIDS-NIRS conversion of the 16 released SNIRF files (format conversion only; see README).
-  - sub-003 rebuilt from 003/003_NIRS.csv because the released 003/003.snirf is a byte copy of 007/007.snirf (column order verified exactly on 14 participants).
+  - Initial BIDS-NIRS conversion of the fNIRS-only subset (15 of 16 SNIRF files converted with unchanged signals; sub-003 rebuilt from CSV as noted below; see README).
+  - sub-003 rebuilt from 003/003_NIRS.csv because the released 003/003.snirf is a byte copy of 007/007.snirf (one trailing CSV row dropped, 16 Hz time axis reconstructed from sample index, and probe/wavelengths borrowed from the other files; column order verified exactly on 14 participants).
   - Upstream EEG/ECG/EMG CSV files and Documentation.pdf not included.

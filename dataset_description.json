@@ -1,7 +1,7 @@
 {
-  "Name": "Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States",
+  "Name": "Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States (fNIRS-only subset)",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -18,16 +18,17 @@
     }
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.21227/ny7b-tf07",
     "https://ieee-dataport.org/documents/dataset-multi-modal-physiological-signals-fnirs-eeg-ecg-emg-recorded-across-different"
   ],
   "GeneratedBy": [
     {
       "Name": "nemar-digestion-framework fNIRS intake (claude-fnirs-intake)",
-      "Description": "Format conversion to BIDS-NIRS; signal values unchanged; identifying metadata removed (see README)."
+      "Description": "Format conversion of the fNIRS-only subset from IEEE DataPort source DOI 10.21227/ny7b-tf07 to BIDS-NIRS (EEG, ECG, and EMG modalities excluded); 15 of 16 SNIRF recordings retain unchanged signal arrays, while sub-003 was rebuilt from 003/003_NIRS.csv with one dropped trailing row, a reconstructed 16 Hz time axis, and probe/wavelengths borrowed from the other files; identifying metadata removed (see README)."
     }
   ],
   "EthicsApprovals": [
     "The study was approved by the Institutional Review Board (IRB) under protocol number FY24-391, and informed consent was obtained from all participants."
   ],
-  "HowToAcknowledge": "Please cite Charles Mcclary, Mohammad Y. M. Naser, Sumayyah Repole, Ben McKinney, Sylvia Bhattacharya. \"Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States\". https://doi.org/10.21227/ny7b-tf07, and this NEMAR deposit."
+  "HowToAcknowledge": "Please cite Charles Mcclary, Mohammad Y. M. Naser, Sumayyah Repole, Ben McKinney, Sylvia Bhattacharya. \"Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States\" (source DOI 10.21227/ny7b-tf07, https://doi.org/10.21227/ny7b-tf07), and this NEMAR fNIRS-only BIDS deposit."
 }
