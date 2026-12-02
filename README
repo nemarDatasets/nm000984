@@ -34,3 +34,16 @@ Positions are kept inside each SNIRF file (probe group, units per LengthUnit) ex
 Ethics statement, verbatim from the dataset's own Documentation.pdf on IEEE DataPort (doi:10.21227/ny7b-tf07), Section 1 Experimental Setup; the study ran at Kennesaw State University:
 
 > The study was approved by the Institutional Review Board (IRB) under protocol number FY24-391, and informed consent was obtained from all participants.
+
+## Citation and contact
+
+Charles Mcclary, Mohammad Y. M. Naser, Sumayyah Repole, Ben McKinney, Sylvia Bhattacharya. "Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States". https://doi.org/10.21227/ny7b-tf07. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study was approved by the Institutional Review Board (IRB) under protocol number FY24-391, and informed consent was obtained from all participants..
+
+## At a glance
+
+- 16 participant(s); 16 SNIRF recording(s); task(s): emotion; device (sidecar): Biopac MEDELOPT-M; sampling 16.0 Hz (conversion is signal-identical; details in Conversion below).
