@@ -30,5 +30,6 @@
   "EthicsApprovals": [
     "The study was approved by the Institutional Review Board (IRB) under protocol number FY24-391, and informed consent was obtained from all participants."
   ],
-  "HowToAcknowledge": "Please cite Charles Mcclary, Mohammad Y. M. Naser, Sumayyah Repole, Ben McKinney, Sylvia Bhattacharya. \"Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States\" (source DOI 10.21227/ny7b-tf07, https://doi.org/10.21227/ny7b-tf07), and this NEMAR fNIRS-only BIDS deposit."
+  "HowToAcknowledge": "Please cite Charles Mcclary, Mohammad Y. M. Naser, Sumayyah Repole, Ben McKinney, Sylvia Bhattacharya. \"Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States\" (source DOI 10.21227/ny7b-tf07, https://doi.org/10.21227/ny7b-tf07), and this NEMAR fNIRS-only BIDS deposit.",
+  "DatasetDOI": "10.82901/nemar.nm000984"
 }
