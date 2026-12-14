@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of Multi-Modal Physiological Signals (fNIRS, EEG, ECG, EMG) Recorded Across Different Emotional States (fNIRS-only subset)",
-  "description": "An fNIRS-only BIDS-NIRS conversion of a multi-modal physiological dataset recorded from 16 college students during emotion elicitation. Each participant watched a relaxing baseline video followed by an emotion-eliciting video targeting one quadrant of the valence-arousal plane, then reported the emotion felt. The EEG, ECG and EMG recordings of the original release are excluded.",
-  "methods_description": "fNIRS was recorded with a Biopac MEDELOPT-M EEG/fNIRS headset with 8 emitters and 8 detectors over the forehead. Wavelengths were 660 and 850 nm, giving 48 raw-intensity streams sampled at 16 Hz. Participants watched a roughly 30 s baseline video and then one emotion-eliciting video. Data were stored as SNIRF files and converted to BIDS. The sub-003 recording was rebuilt from the source CSV.",
+  "description": "An fNIRS-only subset, converted to BIDS-NIRS, of a multi-modal physiological dataset recorded from 16 college students across different emotional states. Each participant watched a relaxing baseline video followed by an emotion-eliciting video targeting one quadrant of the valence-arousal plane, then reported the emotion felt. The deposit contains forehead fNIRS recordings at 660 and 850 nm; the source EEG, ECG and EMG files are excluded.",
+  "methods_description": "fNIRS was recorded with a Biopac MEDELOPT-M EEG/fNIRS headset with 8 emitters and 8 detectors over the forehead. Wavelengths were 660 and 850 nm, with 48 raw-intensity streams sampled at 16 Hz. Participants watched a baseline video of about 30 s and then an emotion-eliciting video. Fifteen of the 16 SNIRF files are copied unchanged from the source; sub-003 was rebuilt from the source CSV.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,10 +27,10 @@
       "term": "affective neuroscience"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "forehead near-infrared spectroscopy"
     },
     {
-      "term": "SNIRF"
+      "term": "emotion elicitation videos"
     }
   ],
   "related_identifiers": [
@@ -60,9 +60,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6eb16d2e04528edc3f5dfa362f1afdd51cb3ea81f5fdbf278334af1a93295b52"
+  "source_hash": "4d76c2d6fce87a4785890cbdb57e557df7e830750e46981be45071665601a321"
 }
